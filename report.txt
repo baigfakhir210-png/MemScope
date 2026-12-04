@@ -1,0 +1,31 @@
+
+=== MemScope Report ===
+
+
+Total Hits: 8
+
+
+[Leaked_Password] in [heap] at 0x2ea13f13
+Context: b'MARKER = "SECRET_PASSWORD_123"\nHEX_MARK'...
+----------------------------------------
+[API_Key_Pattern] in [heap] at 0x2ea13f59
+Context: b'MARKER = "API_KEY_98765"\nprint(f"'...
+----------------------------------------
+[Leaked_Password] in [heap] at 0x2ea47743
+Context: b'MARKER = "SECRET_PASSWORD_123"\nHEX_MARK'...
+----------------------------------------
+[API_Key_Pattern] in [heap] at 0x2ea47789
+Context: b'MARKER = "API_KEY_98765"\nprint(f"'...
+----------------------------------------
+[Hex_Backdoor] in [anon] at 0x7f928f20b8c0
+Context: b'\x00\x00\xa0:>\xca<[\xfb\xdd\xde\xad\xbe\xef\x00on\x00os\x...
+----------------------------------------
+[API_Key_Pattern] in [anon] at 0x7f928f20b921
+Context: b'\x00\xff\xff\xff\xff\xff\xff\xff\xff"API_KEY_98765"\x00\x0...
+----------------------------------------
+[Leaked_Password] in [anon] at 0x7f928f270bd1
+Context: b'\x00\xff\xff\xff\xff\xff\xff\xff\xff"SECRET_PASSWORD_123"\...
+----------------------------------------
+[API_Key_Pattern] in [anon] at 0x7f928f270ed8
+Context: b't\xe5e\x00\x00\x00\x00\x00\x00\x00API_KEY_98765\x00\x00\x0...
+----------------------------------------

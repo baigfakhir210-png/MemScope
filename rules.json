@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {"name": "Leaked_Password", "type": "string", "pattern": "SECRET_PASSWORD_123"},
+    {"name": "Hex_Backdoor", "type": "hex", "pattern": "deadbeef"},
+    {"name": "API_Key_Pattern", "type": "regex", "pattern": "API_KEY_[0-9]+"}
+  ]
+}
+
